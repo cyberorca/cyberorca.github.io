@@ -15,9 +15,9 @@
   {%- assign page_image = site.image | absolute_url -%}
 {%- endif -%}
 {%- assign same_as = '' | split: '' -%}
-{%- if site.author.github != blank -%}{%- capture u -%}https://github.com/{{ site.author.github }}{%- endcapture -%}{%- assign same_as = same_as | push: u -%}{%- endif -%}
-{%- if site.author.twitter != blank -%}{%- capture u -%}https://twitter.com/{{ site.author.twitter }}{%- endcapture -%}{%- assign same_as = same_as | push: u -%}{%- endif -%}
-{%- if site.author.facebook != blank -%}{%- capture u -%}https://www.facebook.com/{{ site.author.facebook }}{%- endcapture -%}{%- assign same_as = same_as | push: u -%}{%- endif -%}
+{%- assign v = site.author.github | append: '' | strip -%}{%- if v != '' -%}{%- capture u -%}https://github.com/{{ v }}{%- endcapture -%}{%- assign same_as = same_as | push: u -%}{%- endif -%}
+{%- assign v = site.author.twitter | append: '' | strip -%}{%- if v != '' -%}{%- capture u -%}https://twitter.com/{{ v }}{%- endcapture -%}{%- assign same_as = same_as | push: u -%}{%- endif -%}
+{%- assign v = site.author.facebook | append: '' | strip -%}{%- if v != '' -%}{%- capture u -%}https://www.facebook.com/{{ v }}{%- endcapture -%}{%- assign same_as = same_as | push: u -%}{%- endif -%}
 
 <script type="application/ld+json">
 {
