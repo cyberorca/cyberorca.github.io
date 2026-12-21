@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check posts (OG image rule)
+        run: python3 .github/scripts/check-posts.py
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
