@@ -18,7 +18,6 @@ layout: compress
       } else if (state === "light") {
         body.removeAttribute("data-theme");
       } else {
-        // No stored preference yet: follow the OS color scheme.
         window.matchMedia("(prefers-color-scheme: dark)").matches
           ? body.setAttribute("data-theme", "dark")
           : body.removeAttribute("data-theme");
