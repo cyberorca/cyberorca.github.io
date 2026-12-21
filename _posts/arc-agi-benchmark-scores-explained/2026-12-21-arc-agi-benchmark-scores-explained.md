@@ -5,9 +5,18 @@ modified: 2026-12-21 09:00:00 +07:00
 tags: [ai-robotics, ai-benchmarks, arc-agi]
 description: "ARC Prize's leaderboard lists ARC-AGI-2 scores above 95% and ARC-AGI-3 scores that change with the test harness. How to read the numbers, and their limits."
 toc: true
+image: /arc-agi-benchmark-scores-explained/arc-agi-benchmark-scores-explained-og.png
+image_width: 1200
+image_height: 630
+twitter_card: summary_large_image
 ---
 
 The ARC Prize leaderboard, read on 2026-12-21, lists a top ARC-AGI-2 score of 95.8%, held by OpenAI's GPT-6.3 Astra (dated 2026-12-11). The harder ARC-AGI-3 benchmark shows how much the test setup matters: the same model is listed at 83.0% under the standard harness and at 100.0% under a different "provider-adapter" harness. The two numbers are not comparable, and neither says that a model has general intelligence.
+
+<figure>
+<img src="arc-agi-benchmark-scores-explained-hero.svg" alt="Three towers for one model: ARC-AGI-2 at 95.8%, ARC-AGI-3 at 83.0% (standard harness) and 100.0% (adapter harness)." width="1200" height="630" decoding="async" style="max-width:100%;height:auto">
+<figcaption>Illustration: tower heights are proportional to the scores the ARC Prize leaderboard listed for GPT-6.3 Astra on 2026-12-21.</figcaption>
+</figure>
 
 ## Key takeaways
 

@@ -5,9 +5,18 @@ modified: 2026-12-21 10:00:00 +07:00
 tags: [ai-robotics, openai, ai-agents]
 description: "OpenAI describes automated AI research kept under human oversight. No source read claims consciousness, sentience or a firm superintelligence date."
 toc: true
+image: /openai-automated-research-what-was-claimed/openai-automated-research-what-was-claimed-og.png
+image_width: 1200
+image_height: 630
+twitter_card: summary_large_image
 ---
 
 OpenAI's recent public statements are about AI systems doing research work, with people directing and checking it. None of the sources read for this post claim that an AI is conscious, sentient, or "thinks by itself" in a human sense. What they describe are timelines for research assistants, and a December 2026 pair of posts about keeping humans in charge.
+
+<figure>
+<img src="openai-automated-research-what-was-claimed-hero.svg" alt="Four-station assembly line: stated targets, humans directing, measured agent decisions, and a dashed empty box: not claimed." width="1200" height="630" decoding="async" style="max-width:100%;height:auto">
+<figcaption>Illustration: what OpenAI stated and measured about automated research, and what none of the sources claim.</figcaption>
+</figure>
 
 ## Key takeaways
 

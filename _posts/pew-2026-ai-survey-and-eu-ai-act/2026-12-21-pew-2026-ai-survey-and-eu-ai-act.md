@@ -5,9 +5,18 @@ modified: 2026-12-21 11:00:00 +07:00
 tags: [policy-ethics, ai-regulation, public-opinion]
 description: "Pew's 2026 survey of 5,273 US adults shows rising concern about AI, alongside key EU AI Act dates. No non-US poll on AI fear was verified."
 toc: true
+image: /pew-2026-ai-survey-and-eu-ai-act/pew-2026-ai-survey-and-eu-ai-act-og.png
+image_width: 1200
+image_height: 630
+twitter_card: summary_large_image
 ---
 
 A Pew Research Center survey of 5,273 US adults, fielded 12-18 October 2026 and published on 2026-12-09, found views of AI turning more negative: 45% now expect AI to hurt society over the next 20 years, up from 40% in February 2026. This is a US-only result. No non-US poll on fear of AI was verified for this post, so it should not be read as "the world's" view.
+
+<figure>
+<img src="pew-2026-ai-survey-and-eu-ai-act-hero.svg" alt="Paired bars: 40% to 45% expect AI to hurt society; 63% to 72% say AI advances too fast. Timeline of four EU AI Act dates." width="1200" height="630" decoding="async" style="max-width:100%;height:auto">
+<figcaption>Illustration: two Pew measures of US opinion (Feb vs Oct 2026) above four EU AI Act dates; the survey covers US adults only.</figcaption>
+</figure>
 
 ## Key takeaways
 

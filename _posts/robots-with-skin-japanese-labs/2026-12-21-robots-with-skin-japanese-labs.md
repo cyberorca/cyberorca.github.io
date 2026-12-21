@@ -5,9 +5,18 @@ modified: 2026-12-21 12:00:00 +07:00
 tags: [ai-robotics, electronic-skin, tactile-sensing]
 description: "Two University of Tokyo projects get lumped together as robot skin: a living-skin face and a wearable sensor. What each showed, and what is only a goal."
 toc: true
+image: /robots-with-skin-japanese-labs/robots-with-skin-japanese-labs-og.png
+image_width: 1200
+image_height: 630
+twitter_card: summary_large_image
 ---
 
 No verified recent release of electronic skin installed on robots was found for this post. What exists are two separate University of Tokyo projects that are often mixed up: a robot face covered in living human-cell skin (published 2024) and a small wearable sensor that measures skin stiffness (press release dated 2026-12-15). Neither is a finished "robot skin", and they solve different problems.
+
+<figure>
+<img src="robots-with-skin-japanese-labs-hero.svg" alt="Left: a robot face base with a living-skin layer and a dashed goal layer. Right: a 1 cm sensor patch worn on skin." width="1200" height="630" decoding="async" style="max-width:100%;height:auto">
+<figcaption>Illustration: two separate University of Tokyo projects; the dashed layer is a goal that has not been shown.</figcaption>
+</figure>
 
 ## Key takeaways
 
