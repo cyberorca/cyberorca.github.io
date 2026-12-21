@@ -73,6 +73,14 @@ include:
   - .htaccess
 
 exclude:
+  - connection-pool/ConnectionPool.tsx
+  - connection-pool/PoolLive.tsx
+  - connection-pool/pool.mjs
+  - connection-pool/pool.d.mts
+  - connection-pool/build.mjs
+  - connection-pool/check.mjs
+  - connection-pool/README.md
+  - connection-pool/kit
   - CLAUDE.md
   - .claude
   - .linus
