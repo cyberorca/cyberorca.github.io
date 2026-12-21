@@ -1,0 +1,32 @@
+{%- assign u = page.url | absolute_url -%}
+{%- capture wa_text -%}{{ page.title }} {{ u }}{%- endcapture -%}
+{%- assign t = page.title | url_encode -%}
+{%- assign eu = u | url_encode -%}
+<nav class="share" aria-label="Share this article">
+  <span class="share-label">Share</span>
+  <button type="button" class="share-native" hidden>Share…</button>
+  <a href="https://wa.me/?text={{ wa_text | url_encode }}" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ eu }}" target="_blank" rel="noopener noreferrer nofollow">LinkedIn</a>
+  <a href="https://twitter.com/intent/tweet?url={{ eu }}&amp;text={{ t }}" target="_blank" rel="noopener noreferrer nofollow">X</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ eu }}" target="_blank" rel="noopener noreferrer nofollow">Facebook</a>
+  <a href="https://t.me/share/url?url={{ eu }}&amp;text={{ t }}" target="_blank" rel="noopener noreferrer nofollow">Telegram</a>
+  <a href="https://www.reddit.com/submit?url={{ eu }}&amp;title={{ t }}" target="_blank" rel="noopener noreferrer nofollow">Reddit</a>
+  <a href="https://news.ycombinator.com/submitlink?u={{ eu }}&amp;t={{ t }}" target="_blank" rel="noopener noreferrer nofollow">Hacker News</a>
+  <a href="mailto:?subject={{ t | replace: '+', '%20' }}&amp;body={{ eu }}">Email</a>
+  <button type="button" class="share-copy" hidden>Copy link</button>
+  <span class="share-status" role="status" aria-live="polite"></span>
+</nav>
+<style>
+.share{display:flex;flex-wrap:wrap;gap:.5em 1em;margin:2em 0 1em}
+.share button{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.share button[hidden]{display:none}
+</style>
+<script>
+(function(){
+  var k=document.querySelector('link[rel=canonical]'),l=k&&k.href;
+  if(!l)return;
+  var n=document.querySelector('.share-native'),c=document.querySelector('.share-copy'),s=document.querySelector('.share-status');
+  if(navigator.share&&n){n.hidden=false;n.onclick=function(){navigator.share({title:document.title,url:l}).catch(function(){});};}
+  if(navigator.clipboard&&c){c.hidden=false;c.onclick=function(){navigator.clipboard.writeText(l).then(function(){c.textContent='Copied';if(s)s.textContent='Link copied';},function(){});};}
+})();
+</script>

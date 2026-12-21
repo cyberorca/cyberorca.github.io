@@ -13,7 +13,7 @@
     {%- capture full_title -%}{{ site.title }}: {{ site.tagline | escape }}{%- endcapture -%}
   {%- endif -%}
   {%- assign seo_desc = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape -%}
-  {%- assign og_title = page.title | default: site.title | escape -%}
+  {%- if page.title -%}{%- assign og_title = page.title | escape -%}{%- else -%}{%- assign og_title = full_title -%}{%- endif -%}
   {%- assign img_w = page.image_width | default: site.image_width | default: 1200 -%}
   {%- assign img_h = page.image_height | default: site.image_height | default: 630 -%}
   <title>{{ full_title }}</title>
