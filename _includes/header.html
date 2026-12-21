@@ -75,7 +75,8 @@
   {% endif %}
   <meta property="og:image:width" content="{{ img_w }}" />
   <meta property="og:image:height" content="{{ img_h }}" />
-  {% assign img_alt = page.image_alt %}{% unless page.image %}{% assign img_alt = site.image_alt %}{% endunless %}{% if img_alt %}<meta property="og:image:alt" content="{{ img_alt | escape }}" />{% endif %}
+  {% if page.image_alt %}{% assign img_alt = page.image_alt %}{% elsif page.image %}{% assign img_alt = '' %}{% else %}{% assign img_alt = site.image_alt %}{% endif %}{% if img_alt != '' and img_alt %}<meta property="og:image:alt" content="{{ img_alt | escape }}" />
+  <meta name="twitter:image:alt" content="{{ img_alt | escape }}" />{% endif %}
   <meta name="twitter:card" content="{{ page.twitter_card | default: site.twitter_card | default: 'summary_large_image' }}" />
   <meta name="twitter:title" content="{{ og_title }}" />
   <meta

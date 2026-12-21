@@ -2,7 +2,8 @@
 """Fail the build if a post breaks the publishing rules (OG image SOP).
 
 Rules per _posts/**/*.md: front matter has title, date, tags, description,
-image, image_width: 1200, image_height: 630, twitter_card: summary_large_image;
+image, image_alt (1 to 125 characters), image_width: 1200, image_height: 630,
+twitter_card: summary_large_image;
 the image file exists beside the post, is a 1200x630 PNG or JPEG, and is at
 most 200 KB.
 
@@ -12,7 +13,7 @@ prints a warning and exits 0, so a bug here cannot block a deploy.
 import glob, os, re, struct, sys
 
 MAX_BYTES = 200 * 1024
-REQUIRED = ["title", "date", "tags", "description", "image"]
+REQUIRED = ["title", "date", "tags", "description", "image", "image_alt"]
 EXPECT = {"image_width": "1200", "image_height": "630", "twitter_card": "summary_large_image"}
 
 
@@ -58,6 +59,9 @@ def check(post):
     for k, v in EXPECT.items():
         if fm.get(k) != v:
             errs.append("%s must be %s (found %r)" % (k, v, fm.get(k)))
+    alt = fm.get("image_alt")
+    if alt and len(alt) > 125:
+        errs.append("image_alt is %d characters, over the 125 limit" % len(alt))
     img = fm.get("image")
     if img:
         d = os.path.dirname(post)

@@ -9,6 +9,7 @@ image: /arc-agi-benchmark-scores-explained/arc-agi-benchmark-scores-explained-og
 image_width: 1200
 image_height: 630
 twitter_card: summary_large_image
+image_alt: "Illustration: three towers for GPT-6.3 Astra: ARC-AGI-2 95.8%; ARC-AGI-3 83.0% (standard) and 100.0% (adapter harness)."
 ---
 
 The ARC Prize leaderboard, read on 2026-12-21, lists a top ARC-AGI-2 score of 95.8%, held by OpenAI's GPT-6.3 Astra (dated 2026-12-11). The harder ARC-AGI-3 benchmark shows how much the test setup matters: the same model is listed at 83.0% under the standard harness and at 100.0% under a different "provider-adapter" harness. The two numbers are not comparable, and neither says that a model has general intelligence.

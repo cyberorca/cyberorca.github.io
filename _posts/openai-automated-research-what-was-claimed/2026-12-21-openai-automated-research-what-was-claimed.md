@@ -9,6 +9,7 @@ image: /openai-automated-research-what-was-claimed/openai-automated-research-wha
 image_width: 1200
 image_height: 630
 twitter_card: summary_large_image
+image_alt: "Illustration: four stations: stated targets, humans directing, measured agent decisions, and a dashed box: not claimed."
 ---
 
 OpenAI's recent public statements are about AI systems doing research work, with people directing and checking it. None of the sources read for this post claim that an AI is conscious, sentient, or "thinks by itself" in a human sense. What they describe are timelines for research assistants, and a December 2026 pair of posts about keeping humans in charge.

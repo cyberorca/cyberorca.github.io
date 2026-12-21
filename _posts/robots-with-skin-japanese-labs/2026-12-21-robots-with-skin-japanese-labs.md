@@ -9,6 +9,7 @@ image: /robots-with-skin-japanese-labs/robots-with-skin-japanese-labs-og.png
 image_width: 1200
 image_height: 630
 twitter_card: summary_large_image
+image_alt: "Illustration: two separate projects: a robot face with living skin plus a goal layer, and a 1 cm sensor patch on human skin."
 ---
 
 No verified recent release of electronic skin installed on robots was found for this post. What exists are two separate University of Tokyo projects that are often mixed up: a robot face covered in living human-cell skin (published 2024) and a small wearable sensor that measures skin stiffness (press release dated 2026-12-15). Neither is a finished "robot skin", and they solve different problems.
