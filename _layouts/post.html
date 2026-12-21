@@ -57,6 +57,8 @@ layout: compress
           {% endif %}
         </header>
 
+        {% include share.html position="top" %}
+
         {% if page.toc %}
           {% include toc.html html=content %}
         {% endif %}
@@ -71,7 +73,7 @@ layout: compress
         </div>
       </article>
 
-      {% include share.html %}
+      {% include share.html position="bottom" %}
     
       {% if page.comments %}
         {% include comments.html %}
