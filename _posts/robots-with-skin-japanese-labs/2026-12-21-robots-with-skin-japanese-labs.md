@@ -28,6 +28,11 @@ No verified recent release of electronic skin installed on robots was found for 
 
 The work comes from the lab of Prof. Shoji Takeuchi at the University of Tokyo's Graduate School of Information Science and Technology, with Michio Kawai as first author. It was published on 2024-06-26 in *Cell Reports Physical Science* (DOI 10.1016/j.xcrp.2024.102066) and covered by JST's Science Japan on 2024-07-26.
 
+<figure>
+<img src="ai-robotics-electronic-skin-tactile-sensing-robots.jpg" alt="Illustration of a humanoid robot head with a smooth white face, exposed neck wiring and a headphone-like ear unit." width="1200" height="1200" loading="lazy" decoding="async" style="max-width:100%;height:auto">
+<figcaption>Illustration only: a generic humanoid robot head. It is not a photo of the University of Tokyo face robot or of any robot with electronic skin.</figcaption>
+</figure>
+
 **Demonstrated:**
 
 - A face-shaped robot covered with cultured human-cell skin (a dermis equivalent).
