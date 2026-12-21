@@ -132,4 +132,7 @@
 
   {% include schema.html %}
 
+  {% if jekyll.environment == "production" %}
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4f533fc84e4046858725e911ac5ddd8f"}'></script><!-- End Cloudflare Web Analytics -->
+  {% endif %}
 </head>
