@@ -4,21 +4,29 @@
 {%- assign eu = u | url_encode -%}
 <nav class="share" aria-label="Share this article">
   <span class="share-label">Share</span>
-  <button type="button" class="share-native" hidden>Share…</button>
-  <a href="https://wa.me/?text={{ wa_text | url_encode }}" target="_blank" rel="noopener noreferrer nofollow">WhatsApp</a>
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ eu }}" target="_blank" rel="noopener noreferrer nofollow">LinkedIn</a>
-  <a href="https://twitter.com/intent/tweet?url={{ eu }}&amp;text={{ t }}" target="_blank" rel="noopener noreferrer nofollow">X</a>
-  <a href="https://www.facebook.com/sharer/sharer.php?u={{ eu }}" target="_blank" rel="noopener noreferrer nofollow">Facebook</a>
-  <a href="https://t.me/share/url?url={{ eu }}&amp;text={{ t }}" target="_blank" rel="noopener noreferrer nofollow">Telegram</a>
-  <a href="https://www.reddit.com/submit?url={{ eu }}&amp;title={{ t }}" target="_blank" rel="noopener noreferrer nofollow">Reddit</a>
-  <a href="https://news.ycombinator.com/submitlink?u={{ eu }}&amp;t={{ t }}" target="_blank" rel="noopener noreferrer nofollow">Hacker News</a>
-  <button type="button" class="share-copy" hidden>Copy link</button>
+  <button type="button" class="share-native" aria-label="Share" title="Share" hidden><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-sh"/></svg></button>
+  <a href="https://wa.me/?text={{ wa_text | url_encode }}" aria-label="Share on WhatsApp" title="Share on WhatsApp" target="_blank" rel="noopener noreferrer nofollow"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-wa"/></svg></a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ eu }}" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer nofollow"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-li"/></svg></a>
+  <a href="https://twitter.com/intent/tweet?url={{ eu }}&amp;text={{ t }}" aria-label="Share on X" title="Share on X" target="_blank" rel="noopener noreferrer nofollow"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-x"/></svg></a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ eu }}" aria-label="Share on Facebook" title="Share on Facebook" target="_blank" rel="noopener noreferrer nofollow"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-fb"/></svg></a>
+  <a href="https://t.me/share/url?url={{ eu }}&amp;text={{ t }}" aria-label="Share on Telegram" title="Share on Telegram" target="_blank" rel="noopener noreferrer nofollow"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-tg"/></svg></a>
+  <a href="https://www.reddit.com/submit?url={{ eu }}&amp;title={{ t }}" aria-label="Share on Reddit" title="Share on Reddit" target="_blank" rel="noopener noreferrer nofollow"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-rd"/></svg></a>
+  <a href="https://news.ycombinator.com/submitlink?u={{ eu }}&amp;t={{ t }}" aria-label="Share on Hacker News" title="Share on Hacker News" target="_blank" rel="noopener noreferrer nofollow"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-hn"/></svg></a>
+  <button type="button" class="share-copy" aria-label="Copy link" title="Copy link" hidden><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-cp"/></svg></button>
   <span class="share-status" role="status" aria-live="polite"></span>
 </nav>
 <style>
-.share{display:flex;flex-wrap:wrap;gap:.5em 1em;margin:2em 0 1em}
-.share button{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
-.share button[hidden]{display:none}
+.share{--share-bg:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:2em 0 1em}
+body[data-theme="dark"] .share{--share-bg:#131418}
+nav.share.share a,nav.share.share a:hover,nav.share.share a:visited,nav.share.share a:focus,nav.share.share a:active,.share button{position:relative;overflow:hidden;box-sizing:border-box;width:44px;height:44px;padding:0;border:2px solid currentColor;border-radius:50%;display:flex;align-items:center;justify-content:center;color:inherit;background:none;font:inherit;text-decoration:none;cursor:pointer}
+nav.share.share a::after,nav.share.share button::after{content:"";position:absolute;left:5%;top:-110%;bottom:auto;font-size:0;line-height:0;width:90%;height:90%;border-radius:50%;background:currentColor;transition:top .2s linear}
+.share svg{position:relative;z-index:1;fill:currentColor}
+nav.share.share a:hover::after,nav.share.share button:hover::after,nav.share.share a:focus-visible::after,nav.share.share button:focus-visible::after{top:5%}
+.share a:hover svg,.share button:hover svg,.share a:focus-visible svg,.share button:focus-visible svg{color:var(--share-bg)}
+.share a:focus-visible,.share button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.share [hidden]{display:none}
+.share-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){nav.share.share a::after,nav.share.share button::after{transition:none}}
 </style>
 <script>
 (function(){
@@ -26,6 +34,10 @@
   if(!l)return;
   var n=document.querySelector('.share-native'),c=document.querySelector('.share-copy'),s=document.querySelector('.share-status');
   if(navigator.share&&n){n.hidden=false;n.onclick=function(){navigator.share({title:document.title,url:l}).catch(function(){});};}
-  if(navigator.clipboard&&c){c.hidden=false;c.onclick=function(){navigator.clipboard.writeText(l).then(function(){c.textContent='Copied';if(s)s.textContent='Link copied';},function(){});};}
+  if(navigator.clipboard&&c){c.hidden=false;c.onclick=function(){navigator.clipboard.writeText(l).then(function(){
+    var u=c.querySelector('use');if(u)u.setAttribute('href','/assets/img/share-sprite.svg#sh-ok');
+    c.setAttribute('aria-label','Link copied');c.title='Link copied';if(s)s.textContent='Link copied';
+    setTimeout(function(){if(u)u.setAttribute('href','/assets/img/share-sprite.svg#sh-cp');c.setAttribute('aria-label','Copy link');c.title='Copy link';if(s)s.textContent='';},2000);
+  },function(){});};}
 })();
 </script>
