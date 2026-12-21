@@ -1,12 +1,16 @@
 # Site settings
 title: Doni K # site title
-description: Wordpress Enthusiast
+tagline: Future tech explained
+description: Plain-English explainers on AI, robotics, biotech, space, energy and quantum computing, with primary sources linked.
 lang: en-US # default lang
 direction: ltr # text direction "ltr" | "rtl", can be overridden per page
 timezone: Asia/Jakarta # set your timezone
 image: assets/img/ogp.png # This image used for Open Graph more info https://ogp.me/
 repo: https://github.com/cyberorca/cyberorca.github.io # site repo [optional]
 mode: dark # default theme "dark" | "light"
+image_width: 640 # size of the default og image; set 1200 x 630 and twitter_card summary_large_image when a wide image exists
+image_height: 640
+twitter_card: summary
 
 # Profile settings
 author:

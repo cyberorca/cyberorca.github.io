@@ -7,17 +7,16 @@
   <meta name="application-name" content="{{ site.title }}" />
   <meta name="apple-mobile-web-app-status-bar-style" content="#fff" />
   <meta name="apple-mobile-web-app-title" content="{{ site.title }}" />
-  <title>
-    {% if page.title %}{{ page.title | escape }} - {{ site.title }}{% else %}{{
-    site.title | escape }}{% endif %}
-  </title>
-  <link
-    rel="alternate"
-    href="{{
-      page.url | remove: 'index.html' | remove: '.html' | absolute_url
-    }}"
-    hreflang="{{ site.lang }}"
-  />
+  {%- if page.title -%}
+    {%- capture full_title -%}{{ page.title | escape }} | {{ site.title }}{%- endcapture -%}
+  {%- else -%}
+    {%- capture full_title -%}{{ site.title }}: {{ site.tagline | escape }}{%- endcapture -%}
+  {%- endif -%}
+  {%- assign seo_desc = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape -%}
+  {%- assign og_title = page.title | default: site.title | escape -%}
+  {%- assign img_w = page.image_width | default: site.image_width | default: 1200 -%}
+  {%- assign img_h = page.image_height | default: site.image_height | default: 630 -%}
+  <title>{{ full_title }}</title>
   <link
     rel="canonical"
     href="{{
@@ -45,37 +44,18 @@
   {% endif %}
   <meta
     name="description"
-    content="{{
-      page.description
-        | default: site.description
-        | strip_html
-        | normalize_whitespace
-        | truncate: 200
-        | escape
-    }}"
+    content="{{ seo_desc }}"
   />
   <meta name="referrer" content="no-referrer-when-downgrade" />
-  <meta property="fb:app_id" content="{{ site.fb_appid }}" />
-  <meta
-    property="og:site_name"
-    content="{% if page.title %}{{ page.title | escape }} | {{
-      site.author.name
-    }}{% else %}{{ site.title | escape }}{% endif %}"
-  />
-  <meta
-    property="og:title"
-    content="{% if page.title %}{{ page.title | escape }} | {{
-      site.author.name
-    }}{% else %}{{ site.title | escape }}{% endif %}"
-  />
-  {% if page.location %}
-  <meta property="og:type" content="article" />
-  <meta
-    property="article:publisher"
-    content="https://web.facebook.com/{{ site.author.facebook }}"
-  />
-  {% else %}
-  <meta property="og:type" content="website" />
+  {% if site.fb_appid %}<meta property="fb:app_id" content="{{ site.fb_appid }}" />{% endif %}
+  <meta property="og:site_name" content="{{ site.title | escape }}" />
+  <meta property="og:title" content="{{ og_title }}" />
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}" />
+  <meta property="og:locale" content="{{ site.lang | replace: '-', '_' }}" />
+  {% if page.layout == 'post' %}
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}" />
+  <meta property="article:modified_time" content="{{ page.modified | default: page.date | date_to_xmlschema }}" />
+  {% for t in page.tags %}<meta property="article:tag" content="{{ t | escape }}" />{% endfor %}
   {% endif %}
   <meta
     property="og:url"
@@ -85,47 +65,30 @@
   />
   <meta
     property="og:description"
-    content="{{
-      page.description
-        | default: site.description
-        | strip_html
-        | normalize_whitespace
-        | truncate: 200
-        | escape
-    }}"
+    content="{{ seo_desc }}"
   />
   {% if page.image %}
   <meta property="og:image" content="{{ page.image | absolute_url }}" />
   {% else %}
   <meta property="og:image" content="{{ site.image | absolute_url }}" />
   {% endif %}
-  <meta property="og:image:width" content="640" />
-  <meta property="og:image:height" content="640" />
-  <meta name="twitter:card" content="summary" />
-  <meta
-    name="twitter:title"
-    content="{% if page.title %}{{ page.title | escape }} | {{
-      site.author.twitter
-    }}{% else %}{{ site.title | escape }}{% endif %}"
-  />
+  <meta property="og:image:width" content="{{ img_w }}" />
+  <meta property="og:image:height" content="{{ img_h }}" />
+  <meta name="twitter:card" content="{{ page.twitter_card | default: site.twitter_card | default: 'summary_large_image' }}" />
+  <meta name="twitter:title" content="{{ og_title }}" />
   <meta
     name="twitter:url"
     content="{{
       page.url  | remove: 'index.html' | remove: '.html' | absolute_url
     }}"
   />
+  {% if site.author.twitter %}
   <meta name="twitter:site" content="@{{ site.author.twitter }}" />
   <meta name="twitter:creator" content="@{{ site.author.twitter }}" />
+  {% endif %}
   <meta
     name="twitter:description"
-    content="{{
-      page.description
-        | default: site.description
-        | strip_html
-        | normalize_whitespace
-        | truncate: 200
-        | escape
-    }}"
+    content="{{ seo_desc }}"
   />
   {% if page.image %}
   <meta name="twitter:image" content="{{ page.image | absolute_url }}" />
@@ -155,8 +118,6 @@
     href="/assets/favicons/safari-pinned-tab.svg"
     color="#5bbad5"
   />
-  <meta name="apple-mobile-web-app-title" content="Jekyll Klise" />
-  <meta name="application-name" content="Jekyll Klise" />
   <meta name="msapplication-TileColor" content="#da532c" />
   <meta name="theme-color" content="#2c2c2c" />
 
