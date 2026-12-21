@@ -4,3 +4,7 @@ node_modules/
 .linus/
 .jekyll-cache/
 .sass-cache/
+.jekyll-metadata
+_drafts
+klise-*.gem
+Gemfile.lock
