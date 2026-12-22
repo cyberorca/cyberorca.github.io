@@ -27,6 +27,8 @@ This website (https://blog.cyberorca.my.id/) is personally owned and operated by
 
 **Analytics.** Cloudflare Web Analytics counts page views, referrers, countries and similar totals. I see summary figures only.
 
+**Fonts.** The page's typefaces (Roboto, Source Sans Pro and Ubuntu Mono) are loaded from Google's font servers (fonts.gstatic.com). When your browser fetches them, Google receives your IP address and standard request details such as your browser type and the page you are on. See [Google's privacy policy](https://policies.google.com/privacy) for how Google handles that data.
+
 **Local storage.** The theme switch stores your choice on your device. It is not sent to the blog.
 
 **Share buttons.** The sharing buttons are plain links and load no social network scripts. If you click one, you leave this site and that network's privacy policy applies.
