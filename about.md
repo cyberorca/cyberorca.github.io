@@ -19,7 +19,7 @@ This blog is where I share my work, technical knowledge and perspectives. It als
 - Facts are checked against primary sources where possible. Each article ends with its sources and their dates.
 - Numbers come from the cited source. If a claim rests on one source, or I could not read a source, the article says so.
 - Some articles are opinion essays. They say so in the first paragraph.
-- Diagrams and header illustrations are made for the article they appear in. When a photo is used, the caption gives the photographer and the licence.
+- Diagrams and header illustrations are made for the article they appear in. When a photo is used, the caption gives the photographer and the licence. Pictures made with AI tools are labelled as AI-generated in the caption.
 - Drafts are prepared with the help of AI tools. I review the text and check the figures against the sources before publishing, and I am responsible for what is published.
 
 ## Corrections
