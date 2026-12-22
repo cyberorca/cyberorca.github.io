@@ -11,7 +11,7 @@ twitter_card: summary_large_image
 toc: true
 ---
 
-TCP/IP was designed in the 1970s, with Vint Cerf and Robert Kahn as its best-known architects and many other people contributing. The regrets that public sources let us verify are Cerf's: the 32-bit address space, and limited built-in security. A third, a design detail called the pseudo-header, appears in only one recent interview. No regret by Kahn was verified, and the sources read do not frame congestion control or DNS as regrets.
+TCP/IP was designed in the 1970s, with Vint Cerf and Robert Kahn as its best-known architects and many other people contributing. The regrets that public sources let us verify are Cerf's: the 32-bit address space, and limited built-in security. A third, a design detail called the pseudo-header, appears in only one recent report. No regret by Kahn was verified, and the sources read do not frame congestion control or DNS as regrets.
 
 <figure>
 <img src="tcp-ip-origin-and-its-designers-regrets-og.jpg" alt="Photo: Vint Cerf in 2007, with the post title text: who built TCP/IP and what Cerf says he got wrong." width="1200" height="630" fetchpriority="high" decoding="async" style="max-width:100%;height:auto">

@@ -2,7 +2,7 @@
 title: "Philosophy of AI & Trojan Horse"
 date: 2026-12-22 15:00:00 +07:00
 tags: [ai-robotics, software-engineering, careers]
-description: "An essay on AI as a Trojan horse for software engineers: a career accelerator that can erode skills and bargaining power, and three habits that keep it a lever."
+description: "An essay on AI as a Trojan horse for software engineers: an accelerator that can erode skills and bargaining power, and three habits that keep it a lever."
 image: /philosophy-of-ai-and-trojan-horse/philosophy-of-ai-and-trojan-horse-og.png
 image_alt: "Illustration: a Trojan horse built from circuit lines and code, with the title Philosophy of AI and Trojan Horse."
 image_width: 1200
