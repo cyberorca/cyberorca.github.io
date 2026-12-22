@@ -1,0 +1,67 @@
+---
+title: Privacy Policy
+permalink: /privacy/
+layout: page
+excerpt: How blog.cyberorca.my.id handles visitor data, cookies, analytics and advertising.
+comments: false
+ads: false
+sitemap: true
+---
+
+*Last updated: 2026-12-23*
+
+## Who runs this site
+
+This website (https://blog.cyberorca.my.id/) is personally owned and operated by Doni Kuntoro, an independent web developer and Ad Tech specialist based in Indonesia. You can reach me through the [Contact page](/contact/).
+
+## In short
+
+- There are no accounts, comments or sign-ups.
+- The blog itself sets no cookies. Your light or dark theme choice is kept in your browser's local storage.
+- Visits are counted with Cloudflare Web Analytics, which is designed to work without cookies.
+- If advertising is switched on, Google AdSense and its partners may use cookies, web beacons or IP addresses to show and measure ads. Visitors in the European Economic Area (EEA), the United Kingdom and Switzerland will be asked for consent first.
+
+## What is collected
+
+**Server data.** The site is served through Cloudflare and hosted on GitHub Pages. As with any website, these services handle technical data such as your IP address, browser type, the page requested and the time, to deliver the page, keep it secure and prevent abuse. I do not use this data to identify visitors. Each service keeps its own logs under its own policy.
+
+**Analytics.** Cloudflare Web Analytics counts page views, referrers, countries and similar totals. I see summary figures only.
+
+**Local storage.** The theme switch stores your choice on your device. It is not sent to the blog.
+
+**Share buttons.** The sharing buttons are plain links and load no social network scripts. If you click one, you leave this site and that network's privacy policy applies.
+
+**Email.** If you write to the address on the Contact page, I use your message and email address only to reply, and keep them as long as needed for that.
+
+## Advertising and third-party cookies
+
+The blog may show ads served by Google AdSense. Google and other third-party vendors may place and read cookies in your browser, or use web beacons or IP addresses, to show ads based on your visits to this and other sites, to measure ads and to prevent fraud. Ads may be personalised or non-personalised, depending on where you are and the choices you make. Ads are labelled "Advertisements".
+
+- How Google uses data from sites that use its services: <https://www.google.com/policies/privacy/partners/>
+- Manage personalised ads in Google's My Ad Center: <https://myadcenter.google.com/>
+- Opt-out tools from advertising industry groups: <https://www.aboutads.info/>
+- You can also block or delete cookies in your browser settings.
+
+## Consent choices (EEA, UK and Switzerland)
+
+When advertising is switched on, visitors in the EEA, the United Kingdom and Switzerland will see a consent banner from a Google-certified consent management platform. It asks whether you allow cookies and the use of personal data for ad personalisation before they are used. You can change or withdraw your choice at any time through the privacy settings link shown on the site. The consent platform keeps a record of your choice.
+
+## Cloudflare and GitHub
+
+Cloudflare acts as a content delivery network and security layer and may set its own technical cookies for security purposes. GitHub Pages hosts the files. See their privacy policies for how they handle data.
+
+## How long data is kept
+
+Server logs and analytics data are kept by Cloudflare and GitHub under their own retention rules. Emails are deleted when they are no longer needed.
+
+## Your rights
+
+Depending on where you live, you may have the right to ask what personal data is held about you, to have it corrected or deleted, to object to some uses, or to withdraw consent. For data I hold (for example your emails), contact me. For data held by Cloudflare, GitHub or Google, please contact them directly.
+
+## Links and children
+
+Articles link to other sites, whose content and privacy practices I do not control. The blog is written for a general adult audience and does not knowingly collect personal data from children.
+
+## Changes
+
+I may update this policy, for example when advertising is switched on. The date at the top shows the latest version.
