@@ -55,7 +55,7 @@ The numbers in "Staying in the loop" are also a reminder that oversight is a mea
 
 Other claims circulating about interviews with Sam Altman, and about large mathematical results attributed to agent teams, were found only in secondary summaries and are not used here. No November or December 2026 post on this topic was found on Altman's own blog (its archive dates did not render).
 
-To see how headline numbers should be read in a different part of AI, see [ARC-AGI at 95%: what the newest benchmark scores show](/arc-agi-benchmark-scores-explained/).
+To see how headline numbers should be read in a different part of AI, see [ARC-AGI at 95%: what the newest benchmark scores show](/arc-agi-benchmark-scores-explained/). For an opinion essay on what AI tools may mean for software engineers, see [Philosophy of AI & Trojan Horse](/philosophy-of-ai-and-trojan-horse/).
 
 ## Sources
 
