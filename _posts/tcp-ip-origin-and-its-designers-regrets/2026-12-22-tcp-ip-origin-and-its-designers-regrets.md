@@ -53,7 +53,7 @@ A "flag day" to switch from NCP to TCP/IP was planned for 1 January 1983 in RFC 
 
 - No regret by Kahn was found in the sources read. Absence in these sources is not proof that none exists.
 - Congestion control (Jacobson's 1988 work) and DNS were not framed as regrets by Cerf in any source read.
-- This article is independent. Cerf and Kahn did not review it, and it does not speculate about their motives.
+- Quotes come from public interviews with Cerf; he and Kahn have not reviewed this article, and it reports what Cerf said without guessing why.
 - Cerf and Kahn did not work alone, and exact dates for the TCP/IP split in 1978 were not verified, so none is given.
 - No IPv6 adoption figure is given; none was verified.
 
