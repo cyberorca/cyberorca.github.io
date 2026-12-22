@@ -27,11 +27,11 @@ For a software engineer, AI works like a Trojan horse: it arrives as an instant 
 
 ## Why a Trojan horse
 
-In the Greek legend, the horse was a gift that looked like a win. The danger was not the gift itself but accepting it without asking what was inside. The comparison here is the same: AI tools are useful, and the risk lies in taking them in without a filter.
+In the legend as Virgil tells it, the horse was a gift that looked like a win. The danger was not the gift itself but accepting it without asking what was inside. The comparison here is the same: AI tools are useful, and the risk lies in taking them in without a filter.
 
 ## 1. The seniority trap
 
-AI lets a junior or mid-level engineer produce complex features about as fast as a senior. That can create an illusion of competence. The problem appears at an edge case or a critical outage. Without a deep grasp of how memory, networking or concurrency work, an engineer can be stuck when the AI can no longer guess the answer.
+AI can let a junior or mid-level engineer produce complex features about as fast as a senior. That can create an illusion of competence. The problem appears at an edge case or a critical outage. Without a deep grasp of how memory, networking or concurrency work, an engineer can be stuck when the AI can no longer guess the answer.
 
 There is a career side too. An engineer can look very productive in the early years and still stall, because they never went through the hard stretch of solving difficult problems, which is what builds the intuition of a Senior or Staff Engineer.
 
