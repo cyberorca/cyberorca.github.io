@@ -17,7 +17,7 @@ This website (https://blog.cyberorca.my.id/) is personally owned and operated by
 ## In short
 
 - There are no accounts, comments or sign-ups.
-- The blog itself sets no cookies. Your light or dark theme choice is kept in your browser's local storage.
+- The blog's own pages set no cookies. Your light or dark theme choice is kept in your browser's local storage. One article embeds a YouTube video that loads from Google when that page is opened (see "Embedded video" below).
 - Visits are counted with Cloudflare Web Analytics, which is designed to work without cookies.
 - If advertising is switched on, Google AdSense and its partners may use cookies, web beacons or IP addresses to show and measure ads. Visitors in the European Economic Area (EEA), the United Kingdom and Switzerland will be asked for consent first.
 
@@ -32,6 +32,8 @@ This website (https://blog.cyberorca.my.id/) is personally owned and operated by
 **Local storage.** The theme switch stores your choice on your device. It is not sent to the blog.
 
 **Share buttons.** The sharing buttons are plain links and load no social network scripts. If you click one, you leave this site and that network's privacy policy applies.
+
+**Embedded video.** The article [A Short Joke About Coders in 2030](/coders-in-2030-ai-programming-joke/) embeds a YouTube video in YouTube's privacy-enhanced mode, so the player loads from youtube-nocookie.com, a Google domain, as soon as that page is opened and before you press play. Google then receives your IP address and standard request details such as your browser type and the page you are on, and the player loads Google resources such as scripts, styles, fonts and images. Google says that in this mode your views are not used to personalise your YouTube browsing and that ads shown are non-personalised. The Google pages I read do not say whether cookies or similar storage are set before you play the video, so I do not claim that none are. In a test I ran, no cookie was set when the page loaded, but that is not a promise for every browser or country. No other page of this blog loads anything from YouTube; the article also gives a plain link to the video. See [Google's privacy policy](https://policies.google.com/privacy).
 
 **Email.** If you write to the address on the Contact page, I use your message and email address only to reply, and keep them as long as needed for that.
 
