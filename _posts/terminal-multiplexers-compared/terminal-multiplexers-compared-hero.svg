@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">Terminal multiplexers: a split terminal, a cut network line and a server that keeps three sessions running</title><desc id="d">Isometric laptop whose screen shows three terminal panes, a dashed network line with a gap and cut marks, two arrows for detach and attach, and a server with three session blocks.</desc>
+<defs><radialGradient id="bg" cx="50%" cy="40%" r="80%"><stop offset="0" stop-color="#18222d"/><stop offset="1" stop-color="#0d141b"/></radialGradient>
+<radialGradient id="sh"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<ellipse cx="593.8" cy="493" rx="187.5" ry="82.5" fill="url(#sh)"/>
+<ellipse cx="1049.7" cy="535.3" rx="125" ry="55" fill="url(#sh)"/>
+<line x1="680.5" y1="527.3" x2="779.5" y2="527.3" stroke="#8b98a5" stroke-width="3" stroke-dasharray="9 7"/>
+<line x1="851.6" y1="527.3" x2="941.6" y2="527.3" stroke="#8b98a5" stroke-width="3" stroke-dasharray="9 7"/>
+<line x1="797.5" y1="513" x2="797.5" y2="541.6" stroke="#e08a8a" stroke-width="3" />
+<line x1="833.6" y1="513" x2="833.6" y2="541.6" stroke="#e08a8a" stroke-width="3" />
+<g><polygon points="481.2,465.5 616.3,543.5 616.3,533.1 481.2,455.1" fill="#a2afbb" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="695.1,498 616.3,543.5 616.3,533.1 695.1,487.6" fill="#76828e" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="560,409.6 695.1,487.6 616.3,533.1 481.2,455.1" fill="#d5dde5" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="528.5,466.8 596,505.8 596,504.5 528.5,465.5" fill="#566472" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="627.5,487.6 596,505.8 596,504.5 627.5,486.3" fill="#3d4853" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="560,447.3 627.5,486.3 596,504.5 528.5,465.5" fill="#7d8c9b" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="551,414.8 686.1,492.8 686.1,357.6 551,279.6" fill="#566472" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="695.1,487.6 686.1,492.8 686.1,357.6 695.1,352.4" fill="#3d4853" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="560,274.4 695.1,352.4 686.1,357.6 551,279.6" fill="#7d8c9b" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<polygon points="560,407 616.3,439.5 616.3,322.5 560,290" fill="#0b1218" stroke="#5fd3c2" stroke-width="1.6"/>
+<line x1="566.8" y1="309.5" x2="593.8" y2="325.1" stroke="#5fd3c2" stroke-width="2.4" />
+<line x1="566.8" y1="330.3" x2="605" y2="352.4" stroke="#5fd3c2" stroke-width="2.4" />
+<line x1="566.8" y1="351.1" x2="584.8" y2="361.5" stroke="#5fd3c2" stroke-width="2.4" />
+<line x1="566.8" y1="371.9" x2="600.5" y2="391.4" stroke="#5fd3c2" stroke-width="2.4" />
+<polygon points="623,386.2 677.1,417.4 677.1,357.6 623,326.4" fill="#0b1218" stroke="#5fd3c2" stroke-width="1.6"/>
+<line x1="629.8" y1="351.1" x2="656.8" y2="366.7" stroke="#5fd3c2" stroke-width="2.4" />
+<line x1="629.8" y1="369.3" x2="665.8" y2="390.1" stroke="#5fd3c2" stroke-width="2.4" />
+<polygon points="623,443.4 677.1,474.6 677.1,425.2 623,394" fill="#0b1218" stroke="#5fd3c2" stroke-width="1.6"/>
+<line x1="629.8" y1="410.9" x2="661.3" y2="429.1" stroke="#5fd3c2" stroke-width="2.4" />
+<line x1="629.8" y1="429.1" x2="647.8" y2="439.5" stroke="#5fd3c2" stroke-width="2.4" />
+<g><polygon points="948.4,520.8 1061,585.8 1061,528.6 948.4,463.6" fill="#566472" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1151,533.8 1061,585.8 1061,528.6 1151,476.6" fill="#3d4853" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1038.5,411.6 1151,476.6 1061,528.6 948.4,463.6" fill="#7d8c9b" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="948.4,458.4 1061,523.4 1061,466.2 948.4,401.2" fill="#566472" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1151,471.4 1061,523.4 1061,466.2 1151,414.2" fill="#3d4853" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1038.5,349.2 1151,414.2 1061,466.2 948.4,401.2" fill="#7d8c9b" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<circle cx="961.9" cy="499.9" r="3.2" fill="#f4c875"/>
+<circle cx="973.2" cy="506.4" r="3.2" fill="#5fd3c2"/>
+<circle cx="984.4" cy="512.9" r="3.2" fill="#5fd3c2"/>
+<line x1="1004.7" y1="524.7" x2="1049.7" y2="550.7" stroke="#566472" stroke-width="3" />
+<circle cx="961.9" cy="437.6" r="3.2" fill="#f4c875"/>
+<circle cx="973.2" cy="444.1" r="3.2" fill="#5fd3c2"/>
+<circle cx="984.4" cy="450.6" r="3.2" fill="#5fd3c2"/>
+<line x1="1004.7" y1="462.3" x2="1049.7" y2="488.3" stroke="#566472" stroke-width="3" />
+<g><polygon points="977.7,394.7 1002.4,408.9 1002.4,375.2 977.7,360.9" fill="#42a999" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1052,380.3 1002.4,408.9 1002.4,375.2 1052,346.5" fill="#2d7b70" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1027.2,332.3 1052,346.5 1002.4,375.2 977.7,360.9" fill="#78d8c9" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="1011.4,414.2 1036.2,428.4 1036.2,394.7 1011.4,380.4" fill="#42a999" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1085.7,399.9 1036.2,428.4 1036.2,394.7 1085.7,366.1" fill="#2d7b70" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1061,351.8 1085.7,366.1 1036.2,394.7 1011.4,380.4" fill="#78d8c9" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="1045.2,433.7 1070,447.9 1070,414.2 1045.2,399.9" fill="#42a999" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1119.5,419.4 1070,447.9 1070,414.2 1119.5,385.6" fill="#2d7b70" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1094.8,371.3 1119.5,385.6 1070,414.2 1045.2,399.9" fill="#78d8c9" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<polygon points="766,548.7 842.6,548.7 842.6,541.6 883.1,555.9 842.6,570.2 842.6,563 766,563" fill="#2f5a69" stroke="#8b98a5" stroke-width="1"/>
+<polygon points="865.1,579.9 788.5,579.9 788.5,572.8 748,587.1 788.5,601.4 788.5,594.2 865.1,594.2" fill="#6a4f2f" stroke="#8b98a5" stroke-width="1"/>
+<text x="548.7" y="572" font-size="18" font-weight="400" fill="#b4c2d0" text-anchor="middle">terminal in panes</text>
+<text x="815.6" y="611" font-size="18" font-weight="400" fill="#b4c2d0" text-anchor="middle">detach / attach</text>
+<text x="1150" y="612" font-size="18" font-weight="400" fill="#b4c2d0" text-anchor="end">server keeps sessions running</text>
+<rect x="70" y="126" width="72" height="8" rx="4" fill="#f4c875"/>
+<text x="66" y="205" font-size="62" font-weight="800" fill="#e6edf3" text-anchor="start">Terminal</text>
+<text x="66" y="275" font-size="62" font-weight="800" fill="#e6edf3" text-anchor="start">multiplexers</text>
+<text x="70" y="85" font-size="32" font-weight="800" fill="#e6edf3" text-anchor="start">Doni K</text>
+<text x="70" y="600" font-size="28" font-weight="700" fill="#86c1f2" text-anchor="start">Future tech explained</text>
+<rect x="1018" y="22" width="162" height="30" rx="15" fill="none" stroke="#51606f"/><text x="1099" y="43" font-size="15" font-weight="600" fill="#9aa7b4" text-anchor="middle">ILLUSTRATION</text>
+</svg>

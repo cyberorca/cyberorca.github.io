@@ -61,6 +61,8 @@ A "flag day" to switch from NCP to TCP/IP was planned for 1 January 1983 in RFC 
 
 For another explainer on this blog, see [ARC-AGI benchmark scores explained](/arc-agi-benchmark-scores-explained/).
 
+For a practical tool that keeps remote work running when a connection drops, see [Terminal Multiplexers Compared: tmux, Screen, Zellij](/terminal-multiplexers-compared/).
+
 ## Sources
 
 - Internet Society, "A Brief History of the Internet", 1997: <https://www.internetsociety.org/internet/history-internet/brief-history-internet/>
