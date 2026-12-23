@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">Post-quantum cryptography: an old padlock replaced by a new lattice padlock, with a 2024, 2030 and 2035 timeline</title><desc id="d">Isometric old padlock and new padlock with a lattice pattern, an arrow between them, and a timeline with 2024 solid and 2030 and 2035 dashed as targets.</desc>
+<defs><radialGradient id="bg" cx="50%" cy="40%" r="80%"><stop offset="0" stop-color="#18222d"/><stop offset="1" stop-color="#0d141b"/></radialGradient>
+<radialGradient id="sh"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<ellipse cx="699.1" cy="402.5" rx="102.5" ry="45.1" fill="url(#sh)"/>
+<g><polygon points="666.5,308 675.5,313.2 675.5,269 666.5,263.8" fill="#a2afbb" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="684.5,308 675.5,313.2 675.5,269 684.5,263.8" fill="#76828e" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="675.5,258.6 684.5,263.8 675.5,269 666.5,263.8" fill="#d5dde5" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="713.8,335.3 722.8,340.5 722.8,296.3 713.8,291.1" fill="#a2afbb" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="731.8,335.3 722.8,340.5 722.8,296.3 731.8,291.1" fill="#76828e" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="722.8,285.9 731.8,291.1 722.8,296.3 713.8,291.1" fill="#d5dde5" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="666.5,274.2 722.8,306.7 722.8,296.3 666.5,263.8" fill="#a2afbb" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="731.8,301.5 722.8,306.7 722.8,296.3 731.8,291.1" fill="#76828e" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="675.5,258.6 731.8,291.1 722.8,296.3 666.5,263.8" fill="#d5dde5" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="639.5,383.4 718.3,428.9 718.3,356.1 639.5,310.6" fill="#566472" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="758.8,405.5 718.3,428.9 718.3,356.1 758.8,332.7" fill="#3d4853" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="680,287.2 758.8,332.7 718.3,356.1 639.5,310.6" fill="#7d8c9b" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<circle cx="678.9" cy="367.2" r="6" fill="#0b1218"/>
+<polygon points="676.6,368.5 681.1,371.1 682.3,389.9 675.5,386" fill="#0b1218" />
+<line x1="648.5" y1="328.8" x2="666.5" y2="349.6" stroke="#7d8c9b" stroke-width="1.4" />
+<line x1="698" y1="401.6" x2="709.3" y2="397.7" stroke="#7d8c9b" stroke-width="1.4" />
+<ellipse cx="1039.1" cy="402.5" rx="102.5" ry="45.1" fill="url(#sh)"/>
+<g><polygon points="1006.5,308 1015.5,313.2 1015.5,269 1006.5,263.8" fill="#42a999" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1024.5,308 1015.5,313.2 1015.5,269 1024.5,263.8" fill="#2d7b70" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1015.5,258.6 1024.5,263.8 1015.5,269 1006.5,263.8" fill="#78d8c9" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="1053.8,335.3 1062.8,340.5 1062.8,296.3 1053.8,291.1" fill="#42a999" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1071.8,335.3 1062.8,340.5 1062.8,296.3 1071.8,291.1" fill="#2d7b70" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1062.8,285.9 1071.8,291.1 1062.8,296.3 1053.8,291.1" fill="#78d8c9" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="1006.5,274.2 1062.8,306.7 1062.8,296.3 1006.5,263.8" fill="#42a999" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1071.8,301.5 1062.8,306.7 1062.8,296.3 1071.8,291.1" fill="#2d7b70" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1015.5,258.6 1071.8,291.1 1062.8,296.3 1006.5,263.8" fill="#78d8c9" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="979.5,383.4 1058.3,428.9 1058.3,356.1 979.5,310.6" fill="#4189c8" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1098.8,405.5 1058.3,428.9 1058.3,356.1 1098.8,332.7" fill="#2d6599" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="1020,287.2 1098.8,332.7 1058.3,356.1 979.5,310.6" fill="#86c1f2" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<line x1="993" y1="375.6" x2="1009.9" y2="385.3" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="993" y1="375.6" x2="993" y2="354.8" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="993" y1="354.8" x2="1009.9" y2="364.6" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="993" y1="354.8" x2="993" y2="334" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="993" y1="334" x2="1009.9" y2="343.8" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1009.9" y1="385.3" x2="1026.7" y2="395.1" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1009.9" y1="385.3" x2="1009.9" y2="364.6" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1009.9" y1="364.6" x2="1026.7" y2="374.3" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1009.9" y1="364.6" x2="1009.9" y2="343.8" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1009.9" y1="343.8" x2="1026.7" y2="353.5" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1026.7" y1="395.1" x2="1043.6" y2="404.8" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1026.7" y1="395.1" x2="1026.7" y2="374.3" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1026.7" y1="374.3" x2="1043.6" y2="384.1" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1026.7" y1="374.3" x2="1026.7" y2="353.5" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1026.7" y1="353.5" x2="1043.6" y2="363.3" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1043.6" y1="404.8" x2="1043.6" y2="384.1" stroke="#5fd3c2" stroke-width="1.6" />
+<line x1="1043.6" y1="384.1" x2="1043.6" y2="363.3" stroke="#5fd3c2" stroke-width="1.6" />
+<circle cx="993" cy="375.6" r="3" fill="#a8efe4"/>
+<circle cx="993" cy="354.8" r="3" fill="#a8efe4"/>
+<circle cx="993" cy="334" r="3" fill="#a8efe4"/>
+<circle cx="1009.9" cy="385.3" r="3" fill="#a8efe4"/>
+<circle cx="1009.9" cy="364.6" r="3" fill="#a8efe4"/>
+<circle cx="1009.9" cy="343.8" r="3" fill="#a8efe4"/>
+<circle cx="1026.7" cy="395.1" r="3" fill="#a8efe4"/>
+<circle cx="1026.7" cy="374.3" r="3" fill="#a8efe4"/>
+<circle cx="1026.7" cy="353.5" r="3" fill="#a8efe4"/>
+<circle cx="1043.6" cy="404.8" r="3" fill="#a8efe4"/>
+<circle cx="1043.6" cy="384.1" r="3" fill="#a8efe4"/>
+<circle cx="1043.6" cy="363.3" r="3" fill="#a8efe4"/>
+<polygon points="800.5,385.4 908.5,385.4 908.5,376.3 958.1,394.5 908.5,412.7 908.5,403.6 800.5,403.6" fill="#3a5a6a" stroke="#8b98a5" stroke-width="1"/>
+<rect x="90" y="498" width="1000" height="14" rx="3" fill="#2a3744" stroke="#3a4a5a"/>
+<g><polygon points="79.5,516.7 99.7,528.4 99.7,484.2 79.5,472.5" fill="#42a999" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="120,516.7 99.7,528.4 99.7,484.2 120,472.5" fill="#2d7b70" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="99.7,460.8 120,472.5 99.7,484.2 79.5,472.5" fill="#78d8c9" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<text x="108" y="556" font-size="28" font-weight="700" fill="#e6edf3" text-anchor="start">2024</text>
+<text x="108" y="582" font-size="19" font-weight="400" fill="#9aa7b4" text-anchor="start">standards published</text>
+<g><polygon points="592.2,516.7 612.5,528.4 612.5,484.2 592.2,472.5" fill="rgba(180,194,208,.06)" stroke="#b4c2d0" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/><polygon points="632.7,516.7 612.5,528.4 612.5,484.2 632.7,472.5" fill="rgba(180,194,208,.04)" stroke="#b4c2d0" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/><polygon points="612.5,460.8 632.7,472.5 612.5,484.2 592.2,472.5" fill="rgba(180,194,208,.10)" stroke="#b4c2d0" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/></g>
+<text x="632.7" y="556" font-size="28" font-weight="700" fill="#b4c2d0" text-anchor="middle">2030</text>
+<text x="632.7" y="582" font-size="19" font-weight="400" fill="#9aa7b4" text-anchor="middle">target</text>
+<g><polygon points="1019.5,516.7 1039.7,528.4 1039.7,484.2 1019.5,472.5" fill="rgba(180,194,208,.06)" stroke="#b4c2d0" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/><polygon points="1060,516.7 1039.7,528.4 1039.7,484.2 1060,472.5" fill="rgba(180,194,208,.04)" stroke="#b4c2d0" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/><polygon points="1039.7,460.8 1060,472.5 1039.7,484.2 1019.5,472.5" fill="rgba(180,194,208,.10)" stroke="#b4c2d0" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/></g>
+<text x="1060" y="556" font-size="28" font-weight="700" fill="#b4c2d0" text-anchor="end">2035</text>
+<text x="1060" y="582" font-size="19" font-weight="400" fill="#9aa7b4" text-anchor="end">target</text>
+<rect x="70" y="126" width="72" height="8" rx="4" fill="#f4c875"/>
+<text x="66" y="205" font-size="64" font-weight="800" fill="#e6edf3" text-anchor="start">Post-quantum</text>
+<text x="66" y="277" font-size="64" font-weight="800" fill="#e6edf3" text-anchor="start">cryptography</text>
+<text x="70" y="85" font-size="32" font-weight="800" fill="#e6edf3" text-anchor="start">Doni K</text>
+<text x="70" y="345" font-size="28" font-weight="700" fill="#86c1f2" text-anchor="start">Future tech explained</text>
+<rect x="1018" y="22" width="162" height="30" rx="15" fill="none" stroke="#51606f"/><text x="1099" y="43" font-size="15" font-weight="600" fill="#9aa7b4" text-anchor="middle">ILLUSTRATION</text>
+<text x="1160" y="616" font-size="15" font-weight="400" fill="#9aa7b4" text-anchor="end">Dashed = target, not completed</text>
+</svg>

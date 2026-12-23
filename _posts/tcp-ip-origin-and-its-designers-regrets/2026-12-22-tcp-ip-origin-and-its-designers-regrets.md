@@ -63,6 +63,8 @@ For another explainer on this blog, see [ARC-AGI benchmark scores explained](/ar
 
 For a practical tool that keeps remote work running when a connection drops, see [Terminal Multiplexers Compared: tmux, Screen, Zellij](/terminal-multiplexers-compared/).
 
+For a newer change to how internet connections are secured, see [Post-Quantum Cryptography: What NIST Standardised](/post-quantum-cryptography-what-nist-standardised/).
+
 ## Sources
 
 - Internet Society, "A Brief History of the Internet", 1997: <https://www.internetsociety.org/internet/history-internet/brief-history-internet/>
