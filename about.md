@@ -10,7 +10,7 @@ sitemap: true
 
 ## About me
 
-I'm Doni Kuntoro, an Indonesian web developer and Ad Tech specialist based in Malang, East Java. I have around 15 years of experience in web technologies, digital advertising and ad operations. My work covers web development, ad server management and advertising technology. I work with PHP, Laravel, WordPress, JavaScript, Google Ad Manager and Revive Adserver, and I like open-source technology.
+I'm Doni Kuntoro, an Indonesian web developer and Ad Tech specialist based in Malang, East Java. I have around 15 years of experience in web technologies, digital advertising and ad operations. Since 2015 I have worked in ad technology and ad operations. My work covers web development, ad server management and advertising technology. I work with PHP, Laravel, WordPress, JavaScript, Google Ad Manager and Revive Adserver, and I like open-source technology.
 
 This blog is where I share my work, technical knowledge and perspectives. It also covers current technology, science, robotics and biotech, explained in plain language.
 
