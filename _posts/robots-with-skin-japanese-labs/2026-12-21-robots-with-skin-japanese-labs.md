@@ -75,6 +75,8 @@ Other tactile-sensing papers appeared in searches but were not opened, so they a
 
 For a reminder to check what a source actually reports before repeating a headline, see [ARC-AGI at 95%: what the newest benchmark scores show](/arc-agi-benchmark-scores-explained/).
 
+For another look at how far claims about medical technology reach, see [Brain-Computer Interfaces: What Is Proven So Far](/brain-computer-interface-what-is-proven/).
+
 ## Sources
 
 - JST Science Japan, 2024-07-26, article on the living-skin robot face: <https://sj.jst.go.jp/news/202407/n0726-03k.html>

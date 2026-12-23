@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title id="t">Brain-computer interfaces: an abstract head with an implant sends signals to a screen; results come from one to five people per study</title><desc id="d">Isometric blank head on shoulders with a small implant cap, a dashed signal line to a screen showing text lines, and a row of five plain person icons with one highlighted.</desc>
+<defs><radialGradient id="bg" cx="50%" cy="40%" r="80%"><stop offset="0" stop-color="#18222d"/><stop offset="1" stop-color="#0d141b"/></radialGradient>
+<radialGradient id="sh"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<ellipse cx="575.6" cy="428.8" rx="100" ry="44" fill="url(#sh)"/>
+<ellipse cx="906.6" cy="427.5" rx="87.5" ry="38.5" fill="url(#sh)"/>
+<g><polygon points="499.1,413 577.9,458.5 577.9,440.3 499.1,394.8" fill="#566472" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="640.9,422.1 577.9,458.5 577.9,440.3 640.9,403.9" fill="#3d4853" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="562.1,358.4 640.9,403.9 577.9,440.3 499.1,394.8" fill="#7d8c9b" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="552,399.3 570,409.7 570,391.5 552,381.1" fill="#a2afbb" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="588,399.3 570,409.7 570,391.5 588,381.1" fill="#76828e" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="570,370.7 588,381.1 570,391.5 552,381.1" fill="#d5dde5" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="534,381.1 570,401.9 570,378.5 534,357.7" fill="#a2afbb" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="606,381.1 570,401.9 570,378.5 606,357.7" fill="#76828e" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="570,336.9 606,357.7 570,378.5 534,357.7" fill="#d5dde5" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="520.5,357.7 570,386.3 570,334.3 520.5,305.7" fill="#a2afbb" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="619.5,357.7 570,386.3 570,334.3 619.5,305.7" fill="#76828e" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="570,277.1 619.5,305.7 570,334.3 520.5,305.7" fill="#d5dde5" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="589.1,370.1 593.6,372.7 593.6,357 589.1,354.5" fill="#566472" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="604.9,366.2 593.6,372.7 593.6,357 604.9,350.5" fill="#3d4853" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="600.4,348 604.9,350.5 593.6,357 589.1,354.5" fill="#7d8c9b" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="556.5,305.7 570,313.5 570,308.3 556.5,300.5" fill="#cf9530" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="583.5,305.7 570,313.5 570,308.3 583.5,300.5" fill="#9c6c1e" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="570,292.7 583.5,300.5 570,308.3 556.5,300.5" fill="#f4c875" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="883,412.3 919,433.1 919,425.3 883,404.5" fill="#566472" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="934.8,424 919,433.1 919,425.3 934.8,416.2" fill="#3d4853" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="898.7,395.4 934.8,416.2 919,425.3 883,404.5" fill="#7d8c9b" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="901,409.7 910,414.9 910,394.1 901,388.9" fill="#566472" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="916.7,411 910,414.9 910,394.1 916.7,390.2" fill="#3d4853" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="907.7,385 916.7,390.2 910,394.1 901,388.9" fill="#7d8c9b" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<g><polygon points="866.1,368.8 944.9,414.3 944.9,328.5 866.1,283" fill="#566472" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="953.9,409 944.9,414.3 944.9,328.5 953.9,323.3" fill="#3d4853" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/><polygon points="875.1,277.8 953.9,323.3 944.9,328.5 866.1,283" fill="#7d8c9b" stroke="#0a1016" stroke-width="1" stroke-linejoin="round"/></g>
+<polygon points="872.8,364.9 938.1,402.6 938.1,332.3 872.8,294.7" fill="#0b1218" stroke="#5fd3c2" stroke-width="1.6"/>
+<line x1="879.6" y1="311.5" x2="924.6" y2="337.5" stroke="#5fd3c2" stroke-width="2.4" />
+<line x1="879.6" y1="324.5" x2="931.4" y2="354.5" stroke="#5fd3c2" stroke-width="2.4" />
+<line x1="879.6" y1="337.5" x2="915.6" y2="358.3" stroke="#5fd3c2" stroke-width="2.4" />
+<line x1="879.6" y1="350.5" x2="926.9" y2="377.8" stroke="#5fd3c2" stroke-width="2.4" />
+<line x1="879.6" y1="361" x2="899.9" y2="372.7" stroke="#5fd3c2" stroke-width="2.4" />
+<polyline points="570,300.5 570,264.1 910,264.1 910,303.1" fill="none" stroke="#5fd3c2" stroke-width="2.4" stroke-dasharray="8 6" stroke-linejoin="round"/>
+<circle cx="570" cy="300.5" r="4.5" fill="#a8efe4"/>
+<circle cx="910" cy="303.1" r="4.5" fill="#a8efe4"/>
+<circle cx="738.9" cy="264.1" r="4" fill="#5fd3c2"/>
+<text x="70" y="468" font-size="24" font-weight="700" fill="#e6edf3" text-anchor="start">Published results: 1 to 5 people per study</text>
+<circle cx="100" cy="502" r="11" fill="#566472"/><path d="M82 546 a18 18 0 0 1 36 0 z" fill="#566472"/>
+<circle cx="166" cy="502" r="11" fill="#566472"/><path d="M148 546 a18 18 0 0 1 36 0 z" fill="#566472"/>
+<circle cx="232" cy="502" r="11" fill="#566472"/><path d="M214 546 a18 18 0 0 1 36 0 z" fill="#566472"/>
+<circle cx="298" cy="502" r="11" fill="#f4c875"/><path d="M280 546 a18 18 0 0 1 36 0 z" fill="#f4c875"/>
+<circle cx="364" cy="502" r="11" fill="#566472"/><path d="M346 546 a18 18 0 0 1 36 0 z" fill="#566472"/>
+<rect x="70" y="126" width="72" height="8" rx="4" fill="#f4c875"/>
+<text x="66" y="205" font-size="64" font-weight="800" fill="#e6edf3" text-anchor="start">Brain-computer</text>
+<text x="66" y="277" font-size="64" font-weight="800" fill="#e6edf3" text-anchor="start">interfaces</text>
+<text x="70" y="85" font-size="32" font-weight="800" fill="#e6edf3" text-anchor="start">Doni K</text>
+<text x="70" y="345" font-size="28" font-weight="700" fill="#86c1f2" text-anchor="start">Future tech explained</text>
+<rect x="1018" y="22" width="162" height="30" rx="15" fill="none" stroke="#51606f"/><text x="1099" y="43" font-size="15" font-weight="600" fill="#9aa7b4" text-anchor="middle">ILLUSTRATION</text>
+</svg>
