@@ -29,7 +29,7 @@ url: "https://blog.cyberorca.my.id" #
 baseurl:
 permalink: /:title/
 google_analytics: # leave it blank if not wish
-gtm: true # Google Tag Manager (production only); false turns it off
+gtm: false # Google Tag Manager (production only); false turns it off
 fb_appid:
 
 # Collection setting
