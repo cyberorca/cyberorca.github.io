@@ -18,6 +18,7 @@ This website (https://blog.cyberorca.my.id/) is personally owned and operated by
 
 - There are no accounts, comments or sign-ups.
 - The blog itself sets no cookies. Your light or dark theme choice is kept in your browser's local storage.
+- The pages load Google Tag Manager from googletagmanager.com. At the moment no analytics or advertising tag is active in it, so it sets no analytics or advertising cookies.
 - Visits are counted with Cloudflare Web Analytics, which is designed to work without cookies.
 - If advertising is switched on, Google AdSense and its partners may use cookies, web beacons or IP addresses to show and measure ads. Visitors in the European Economic Area (EEA), the United Kingdom and Switzerland will be asked for consent first.
 
@@ -26,6 +27,8 @@ This website (https://blog.cyberorca.my.id/) is personally owned and operated by
 **Server data.** The site is served through Cloudflare and hosted on GitHub Pages. As with any website, these services handle technical data such as your IP address, browser type, the page requested and the time, to deliver the page, keep it secure and prevent abuse. I do not use this data to identify visitors. Each service keeps its own logs under its own policy.
 
 **Analytics.** Cloudflare Web Analytics counts page views, referrers, countries and similar totals. I see summary figures only.
+
+**Tag management.** The site loads Google Tag Manager, a service that lets the site owner add and change measurement tags without editing the pages. Tag Manager is served from googletagmanager.com, so when it loads, Google receives your IP address and standard request details such as your browser type and the page you are on. At the time of the last update, no analytics or advertising tag is active in Tag Manager. If that changes, I will update this page and, for visitors in the EEA, the United Kingdom and Switzerland, ask for consent before any such tag sets cookies. See [Google's privacy policy](https://policies.google.com/privacy).
 
 **Fonts.** The page's typefaces (Roboto, Source Sans Pro and Ubuntu Mono) are loaded from Google's font servers (fonts.gstatic.com). When your browser fetches them, Google receives your IP address and standard request details such as your browser type and the page you are on. See [Google's privacy policy](https://policies.google.com/privacy) for how Google handles that data.
 
@@ -66,4 +69,4 @@ Articles link to other sites, whose content and privacy practices I do not contr
 
 ## Changes
 
-I may update this policy, for example when advertising is switched on. The date at the top shows the latest version.
+I may update this policy, for example when analytics tags or advertising are switched on. The date at the top shows the latest version.
