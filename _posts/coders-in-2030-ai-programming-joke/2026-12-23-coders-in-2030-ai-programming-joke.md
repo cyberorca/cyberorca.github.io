@@ -2,7 +2,7 @@
 title: "A Short Joke About Coders in 2030"
 date: 2026-12-23 13:06:00 +07:00
 tags: [dev-humor, ai-robotics]
-description: "A short YouTube video by LearnCodez jokes about what coders will be doing in 2030 once AI changes programming. A link, a credit and a few words of context."
+description: "A short YouTube video by LearnCodez jokes about what coders will do in 2030 once AI changes programming. Embedded here with a credit and a little context."
 image: /coders-in-2030-ai-programming-joke/coders-in-2030-ai-programming-joke-og.png
 image_alt: "Illustration: a developer at a desk with a laptop, a small robot beside them and a wall calendar showing the year 2030."
 image_width: 1200
