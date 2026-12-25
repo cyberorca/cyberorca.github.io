@@ -1,6 +1,6 @@
 ---
 title: "How This Blog Is Built: Jekyll, GitHub Pages and Cloudflare"
-date: 2026-12-25 16:45:00 +07:00
+date: 2026-12-26 05:43:00 +07:00
 tags: [web-dev, jekyll, static-sites]
 description: "The stack behind this blog: Jekyll 4.4.1 on GitHub Pages via Actions, build-time checks for images and meta data, JSON-LD and one Cloudflare analytics beacon."
 image: /how-this-blog-is-built/how-this-blog-is-built-og.png

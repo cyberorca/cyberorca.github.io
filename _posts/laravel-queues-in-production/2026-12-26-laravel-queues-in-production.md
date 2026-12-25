@@ -1,6 +1,6 @@
 ---
 title: "Laravel Queues in Production: Workers, Retries, Failed Jobs"
-date: 2026-12-25 16:44:00 +07:00
+date: 2026-12-26 05:42:00 +07:00
 tags: [web-dev, laravel, php]
 description: "Laravel 13 queue workers, retries, backoff, timeouts and failed jobs, with job code run on 13.49.0 and a clear label on what was not tested, like Supervisor."
 image: /laravel-queues-in-production/laravel-queues-in-production-og.png

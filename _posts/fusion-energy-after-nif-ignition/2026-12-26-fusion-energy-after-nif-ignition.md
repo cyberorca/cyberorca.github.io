@@ -1,6 +1,6 @@
 ---
 title: "Fusion Energy After the NIF Ignition Result: What Comes Next"
-date: 2026-12-25 16:44:00 +07:00
+date: 2026-12-26 05:41:00 +07:00
 tags: [space-energy, fusion]
 description: "What NIF's ignition shots showed, why three kinds of energy gain differ, where ITER's schedule stands and what private fusion firms claim."
 image: /fusion-energy-after-nif-ignition/fusion-energy-after-nif-ignition-og.png
