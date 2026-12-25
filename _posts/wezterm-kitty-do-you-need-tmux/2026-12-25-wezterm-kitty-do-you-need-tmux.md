@@ -1,6 +1,6 @@
 ---
 title: "WezTerm and kitty: Do You Still Need tmux?"
-date: 2026-12-25 16:36:00 +07:00
+date: 2026-12-25 16:38:00 +07:00
 tags: [dev-tools, terminal, linux]
 description: "WezTerm and kitty have tabs, splits and sessions built in. Checked against their own docs: what that covers and when tmux or Zellij is still the better pick."
 image: /wezterm-kitty-do-you-need-tmux/wezterm-kitty-do-you-need-tmux-og.png

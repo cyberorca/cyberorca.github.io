@@ -1,6 +1,6 @@
 ---
 title: "How AI Agents Work: the Loop, the Tools and Where They Fail"
-date: 2026-12-25 16:32:00 +07:00
+date: 2026-12-25 16:37:00 +07:00
 tags: [ai-robotics, ai-agents, llm]
 description: "How an AI agent works: a model calling tools in a loop, with memory and a stop rule. Anthropic and OpenAI sources, dated benchmarks, known failure modes."
 image: /how-ai-agents-work/how-ai-agents-work-og.png

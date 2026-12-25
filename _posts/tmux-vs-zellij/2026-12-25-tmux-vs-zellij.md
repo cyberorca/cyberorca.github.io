@@ -1,6 +1,6 @@
 ---
 title: "tmux vs Zellij: Which One to Pick"
-date: 2026-12-25 16:33:00 +07:00
+date: 2026-12-25 16:36:00 +07:00
 tags: [dev-tools, terminal, linux]
 description: "tmux 3.8a or Zellij 0.46.2? A comparison from official docs: config, discoverability, plugins, session recovery, remote access and who each one suits."
 image: /tmux-vs-zellij/tmux-vs-zellij-og.png

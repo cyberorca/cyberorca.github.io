@@ -1,6 +1,6 @@
 ---
 title: "Ad Tech Glossary: Ad Server, SSP, DSP and Exchange"
-date: 2026-12-25 16:36:00 +07:00
+date: 2026-12-25 16:39:00 +07:00
 tags: [web-ad-tech, glossary]
 description: "Ad server, SSP, DSP, ad exchange, header bidding, ads.txt and sellers.json in plain English, with how they connect and what the official sources say."
 image: /ad-tech-glossary-ssp-dsp-exchange/ad-tech-glossary-ssp-dsp-exchange-og.png
