@@ -30,6 +30,9 @@ baseurl:
 permalink: /:title/
 google_analytics: # leave it blank if not wish
 gtm: false # Google Tag Manager (production only); false turns it off
+adsense: # Google AdSense (production only); keep enabled: false until the real publisher ID is set
+  enabled: false
+  client: ca-pub-XXXXXXXXXXXXXXXX
 fb_appid:
 
 # Collection setting
