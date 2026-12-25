@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://blog.cyberorca.my.id/sitemap.xml
+Sitemap: https://cyberorca.my.id/sitemap.xml

@@ -2,17 +2,17 @@
 title: Privacy Policy
 permalink: /privacy/
 layout: page
-excerpt: How blog.cyberorca.my.id handles visitor data, cookies, analytics and advertising.
+excerpt: How cyberorca.my.id handles visitor data, cookies, analytics and advertising.
 comments: false
 ads: false
 sitemap: true
 ---
 
-*Last updated: 2026-12-23*
+*Last updated: 2026-12-26*
 
 ## Who runs this site
 
-This website (https://blog.cyberorca.my.id/) is personally owned and operated by Doni Kuntoro, an independent web developer and Ad Tech specialist based in Indonesia. You can reach me through the [Contact page](/contact/).
+This website (https://cyberorca.my.id/) is personally owned and operated by Doni Kuntoro, an independent web developer and Ad Tech specialist based in Indonesia. You can reach me through the [Contact page](/contact/).
 
 ## In short
 

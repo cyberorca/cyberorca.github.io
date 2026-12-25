@@ -25,7 +25,7 @@ author:
   avatar: /assets/img/avatar.jpeg # change with your own avatar
 
 # URL settings
-url: "https://blog.cyberorca.my.id" #
+url: "https://cyberorca.my.id" #
 baseurl:
 permalink: /:title/
 google_analytics: # leave it blank if not wish
