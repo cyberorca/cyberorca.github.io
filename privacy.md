@@ -49,7 +49,7 @@ The blog uses Google AdSense: its code is loaded on most pages, and ads served b
 
 ## Consent choices (EEA, UK and Switzerland)
 
-Visitors in the European Economic Area, the United Kingdom and Switzerland are shown a consent message from Google, where they can choose whether to allow cookies and the use of data for advertising. You can change that choice later with the "Privacy and cookie settings" link in the footer of the home page and of every article. The link appears only where Google reports that these rules apply, and it is not on this page.
+Where required, for example for visitors in the European Economic Area, the United Kingdom and Switzerland, Google may show a consent message about cookies and the use of data for advertising. Where Google's consent tool is available on a page, a "Privacy and cookie settings" link appears in the footer so you can change your choice. It does not appear on every page, including this one. You can also block or delete cookies in your browser settings.
 
 ## Cloudflare and GitHub
 
