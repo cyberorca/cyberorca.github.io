@@ -49,9 +49,7 @@ The blog uses Google AdSense: its code is loaded on most pages, and ads served b
 
 ## Consent choices (EEA, UK and Switzerland)
 
-A consent message for visitors in the European Economic Area, the United Kingdom and Switzerland, from a Google-certified consent management platform, is being set up and is not yet shown. Until then you can block or delete cookies in your browser settings, or use the controls linked above.
-
-{% comment %} CONSENT-LINK: after the Google CMP is published, replace the paragraph above and describe the banner and the link to change or withdraw consent. {% endcomment %}
+Visitors in the European Economic Area, the United Kingdom and Switzerland are shown a consent message from Google, where they can choose whether to allow cookies and the use of data for advertising. You can change that choice later with the "Privacy and cookie settings" link in the footer of the home page and of every article. The link appears only where Google reports that these rules apply, and it is not on this page.
 
 ## Cloudflare and GitHub
 
@@ -71,4 +69,4 @@ Articles link to other sites, whose content and privacy practices I do not contr
 
 ## Changes
 
-I may update this policy, for example when the consent message is added. The date at the top shows the latest version.
+I may update this policy from time to time. The date at the top shows the latest version.
