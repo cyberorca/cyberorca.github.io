@@ -17,9 +17,9 @@ This website (https://cyberorca.my.id/) is personally owned and operated by Doni
 ## In short
 
 - There are no accounts, comments or sign-ups.
-- The blog's own pages set no cookies. Your light or dark theme choice is kept in your browser's local storage. One article embeds a YouTube video that loads from Google when that page is opened (see "Embedded video" below).
+- The blog's own code sets no cookies; Google AdSense may (see below). Your light or dark theme choice is kept in your browser's local storage. One article embeds a YouTube video that loads from Google when that page is opened (see "Embedded video" below).
 - Visits are counted with Cloudflare Web Analytics, which is designed to work without cookies.
-- If advertising is switched on, Google AdSense and its partners may use cookies, web beacons or IP addresses to show and measure ads. Visitors in the European Economic Area (EEA), the United Kingdom and Switzerland will be asked for consent first.
+- Pages of this site load Google AdSense code. Google and its partners may use cookies, web beacons or IP addresses to show and measure ads.
 
 ## What is collected
 
@@ -39,16 +39,19 @@ This website (https://cyberorca.my.id/) is personally owned and operated by Doni
 
 ## Advertising and third-party cookies
 
-The blog may show ads served by Google AdSense. Google and other third-party vendors may place and read cookies in your browser, or use web beacons or IP addresses, to show ads based on your visits to this and other sites, to measure ads and to prevent fraud. Ads may be personalised or non-personalised, depending on where you are and the choices you make. Ads are labelled "Advertisements".
+The blog uses Google AdSense: its code is loaded on most pages, and ads served by Google may be shown. Google and other third-party vendors may place and read cookies in your browser, or use web beacons or IP addresses, to show ads based on your visits to this and other sites, to measure ads and to prevent fraud. Ads may be personalised or non-personalised, depending on where you are and the choices you make. Ads are labelled "Advertisements".
 
 - How Google uses data from sites that use its services: <https://www.google.com/policies/privacy/partners/>
+- Google's advertising policies and technologies: <https://policies.google.com/technologies/ads>
 - Manage personalised ads in Google's My Ad Center: <https://myadcenter.google.com/>
 - Opt-out tools from advertising industry groups: <https://www.aboutads.info/>
 - You can also block or delete cookies in your browser settings.
 
 ## Consent choices (EEA, UK and Switzerland)
 
-When advertising is switched on, visitors in the EEA, the United Kingdom and Switzerland will see a consent banner from a Google-certified consent management platform. It asks whether you allow cookies and the use of personal data for ad personalisation before they are used. You can change or withdraw your choice at any time through the privacy settings link shown on the site. The consent platform keeps a record of your choice.
+A consent message for visitors in the European Economic Area, the United Kingdom and Switzerland, from a Google-certified consent management platform, is being set up and is not yet shown. Until then you can block or delete cookies in your browser settings, or use the controls linked above.
+
+{% comment %} CONSENT-LINK: after the Google CMP is published, replace the paragraph above and describe the banner and the link to change or withdraw consent. {% endcomment %}
 
 ## Cloudflare and GitHub
 
@@ -68,4 +71,4 @@ Articles link to other sites, whose content and privacy practices I do not contr
 
 ## Changes
 
-I may update this policy, for example when advertising is switched on. The date at the top shows the latest version.
+I may update this policy, for example when the consent message is added. The date at the top shows the latest version.
