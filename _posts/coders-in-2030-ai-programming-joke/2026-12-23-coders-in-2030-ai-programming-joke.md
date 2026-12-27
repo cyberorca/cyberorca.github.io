@@ -5,6 +5,8 @@ tags: [dev-humor, ai-robotics]
 description: "A short YouTube video by LearnCodez jokes about what coders will do in 2030 once AI changes programming. Embedded here with a credit and a little context."
 image: /coders-in-2030-ai-programming-joke/coders-in-2030-ai-programming-joke-og.png
 image_alt: "Illustration: a developer at a desk with a laptop, a small robot beside them and a wall calendar showing the year 2030."
+ads: false
+sitemap: false
 image_width: 1200
 image_height: 630
 twitter_card: summary_large_image

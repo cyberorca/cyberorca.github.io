@@ -57,6 +57,10 @@ defaults:
       path: "connection-pool/light.html"
     values:
       sitemap: false
+  - scope:
+      path: "connection-pool/index.html"
+    values:
+      sitemap: false
 
 # Jekyll Compose default front matter
 jekyll_compose:
