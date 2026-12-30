@@ -215,13 +215,17 @@
 
   function renderProg() {
     var rooms = ['find', 'resp', 'prev'], cur = S.room === 'intro' ? -1 : S.room === 'done' ? 3 : rooms.indexOf(S.room);
+    root.setAttribute('data-room', S.room);
+    if (S.room === 'intro') { progEl.replaceChildren(); return; }   // steps and restart appear after Start
     var ol = el('ol', null, { 'class': 'sim-prog' }), i;
     for (i = 0; i < 3; i++) {
-      var li = el('li', (i + 1) + '. ' + t('room_' + rooms[i]), { 'class': i === cur ? 'sim-cur' : '' });
+      var li = el('li', null, { 'class': i === cur ? 'sim-cur' : (i < cur ? 'sim-pass' : '') });
+      li.appendChild(el('span', String(i + 1), { 'class': 'sim-n' }));
+      li.appendChild(el('span', t('room_' + rooms[i])));
       if (i === cur) li.setAttribute('aria-current', 'step');
       ol.appendChild(li);
     }
-    progEl.replaceChildren(ol, btn(t('restart'), function () { reset(); fbEl.replaceChildren(); render(); }, { 'class': 'sim-small' }));
+    progEl.replaceChildren(ol, btn(t('restart'), function () { reset(); fbEl.replaceChildren(); render(); }, { 'class': 'sim-small sim-ghost' }));
   }
 
   function head(key) { return el('h3', t(key), { tabindex: '-1', 'data-h': '1' }); }
