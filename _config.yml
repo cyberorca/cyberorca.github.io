@@ -76,6 +76,9 @@ jekyll_compose:
 # Homepage limit posts
 number_of_posts: 5
 
+# Share buttons to hide (not rendered at all). Keys: telegram, hackernews. Empty list [] shows all.
+share_hide: [telegram, hackernews]
+
 # Build settings
 # theme: klise
 sass:
