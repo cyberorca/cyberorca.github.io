@@ -13,7 +13,7 @@ toc: true
 
 A "secret" in software is anything that proves who you are to another system: an API key, a password, a token, a private key. They are meant to live outside your code. In practice they end up inside it, because it is the quickest way to make something work. This post looks at one vendor's data on how often that happens, what to do the moment it does, and one small first habit, with its limits. It is general background, not professional security advice. It shows no real keys, and it does not describe how anyone finds or abuses them.
 
-Sources accessed 27 December 2026, re-checked 29 December 2026. This post follows a series that starts with [Is Cybercrime Really Surging?](/is-cybercrime-really-surging/); the posts on [passwords and MFA](/passwords-mfa-and-passkeys/) and [patching](/patching-and-plugins/) are closely related.
+Sources accessed 27 December 2026, re-checked 29 December 2026; the two GitHub Docs pages on removing sensitive data and on push protection were read on 30 December 2026. This post follows a series that starts with [Is Cybercrime Really Surging?](/is-cybercrime-really-surging/); the posts on [passwords and MFA](/passwords-mfa-and-passkeys/) and [patching](/patching-and-plugins/) are closely related.
 
 <figure>
 <img src="your-secrets-are-probably-in-your-repo-hero.svg" alt="Illustration: a code folder with a key slipping out of a pocket, and a check mark beside the commit button." width="1200" height="630" decoding="async" style="max-width:100%;height:auto">
@@ -63,15 +63,30 @@ A calm sequence:
 1. **Revoke or rotate the secret** at the provider (the service that issued it). Create a new one and put it where the code can read it without storing it in the code. Expect a short break in whatever uses the old key; that is the price of cutting off a leaked key, so do not delay to avoid it. Do not paste the old or new key into a chat or a ticket while you work.
 2. **Update the places that use it**, so nothing breaks.
 3. **Check for use you did not expect.** Most providers show when and from where a key was used. Also note what the key could reach, because that tells you what else to change.
-4. **Only then clean the history**, if you decide to. GitHub points out that rewriting history can be destructive and disruptive (it usually means force-pushing), so it is a decision for the people who own the repository.
+4. **Only then clean the history**, if you decide to. GitHub points out that rewriting history can be destructive and disruptive (it usually means force-pushing), so it is a decision for the people who own the repository. Cleaning the history also does not reach copies that others already made, such as clones and forks, and [GitHub's guidance on removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) says commits can stay reachable by their hashes in cached views and through pull requests, so keep treating the old key as exposed.
 
 If the secret protected something that matters, tell whoever is responsible for that system straight away rather than fixing it quietly. If you are not sure what a key can reach, assume the worst and rotate it.
+
+## Try it: what happens to a leaked key? {#sim-title}
+
+<link rel="stylesheet" href="/assets/css/secrets-sim.css">
+<section id="d3-sim" class="sim" aria-labelledby="sim-title" lang="en" data-back="if-a-secret-leaks-replace-first-clean-second">
+<div class="sim-static">
+<p><strong>Practice: find and fix a leaked key.</strong> The interactive version needs JavaScript; this is the same lesson as text. All data in this practice is fake. In the demo repository, a fake key was added in an older commit ("temp key for testing") and later removed from the latest files; it is still in the history, so treat it as exposed. The right order:</p>
+<ol>
+<li>Revoke or rotate the key at the provider that issued it.</li>
+<li>Update the places that use it, and check the provider's log for use you did not expect (either order).</li>
+<li>Only then clean the history, if the repository owners decide to. Cleaning the history does not reach copies that others already made, such as clones and forks, or cached views, so keep treating the old key as exposed; revoking is what fixes the problem.</li>
+</ol>
+<p>Also tell whoever is responsible for the system. A first habit: a pre-commit check. It is a start, not a full scanner, and it can be skipped.</p></div>
+</section>
+<script src="/assets/js/secrets-sim.js" defer></script>
 
 ## One small first habit: check before you commit
 
 A pre-commit hook runs a check on your changes just before each commit and stops the commit if the check fails. The [pre-commit framework](https://pre-commit.com/) has a public collection of hooks, [pre-commit-hooks](https://github.com/pre-commit/pre-commit-hooks), and two of them are relevant here: `detect-aws-credentials` and `detect-private-key`. Descriptions below follow the hooks' documentation and code (accessed 27 December 2026, re-checked 29 December 2026). `detect-aws-credentials` checks for the AWS secrets that you have set up with the AWS command-line tool on your own machine, so it looks for *your* credentials turning up in the files you are committing; it is not a general detector for any AWS-looking key, and it will not notice a colleague's key or another provider's. On a machine with no AWS credentials set up, it either fails or, with an option, checks nothing. `detect-private-key` checks for private keys. Neither is a full secret scanner. A dedicated scanner is the next step if you handle many keys. This post names no specific scanner.
 
-Hooks also have limits: they run only on the machine where they are installed, and the framework's own documentation describes ways to skip them, so they reduce slips but are not a guarantee. A check that runs on the shared side, for example in your build pipeline, does not depend on each person's machine.
+Hooks also have limits: they run only on the machine where they are installed, and the framework's own documentation describes ways to skip them, so they reduce slips but are not a guarantee. A check that runs on the shared side, for example in your build pipeline, does not depend on each person's machine. Some hosts can also block a push that contains a recognised secret before it reaches the repository; GitHub calls this [push protection](https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection), it is often off until someone switches it on, it covers only the secret types it recognises, and it can be bypassed, so it is another layer, not a guarantee.
 
 Two practical points. First, use the **current release** of the hooks, not an old version copied from an example: the latest release in the project's list was v6.0.0 (August 2025, accessed 27 December 2026, re-checked 29 December 2026), and newer ones may exist. Second, set it up by following the framework's own documentation.
 
@@ -85,7 +100,7 @@ Other habits that cost almost nothing:
 ## Sources and scope
 
 - **Referenced public reference:** PayloadsAllTheThings by swisskyrepo, MIT licence, commit 22a2a5f, accessed 27 December 2026, re-checked 29 December 2026 ([upstream](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/22a2a5f)). Its section on reducing the attack surface of leaked keys mentions the two pre-commit hooks above. The section is mentioned in that repository, not recommended here.
-- Everything else comes from the pages linked above, read on 27 December 2026, re-checked 29 December 2026.
+- Everything else comes from the pages linked above, read on 27 December 2026, re-checked 29 December 2026, except the two GitHub Docs pages on removing sensitive data and on push protection, read on 30 December 2026.
 - The vendor figures do not say how many leaks are exploited.
 - Each platform and provider has its own steps for revoking a key; follow their documentation.
 
