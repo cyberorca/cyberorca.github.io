@@ -42,7 +42,6 @@ nav.share.share.share-top a,nav.share.share.share-top button{width:40px;height:4
 </script>
 {%- endif -%}
 <nav class="share share-{{ pos }}" aria-label="Share this article, {{ pos }}">
-  {%- if pos == 'bottom' %}<span class="share-label">Share</span>{% endif %}
   <button type="button" class="share-native" aria-label="Share" title="Share"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-sh"/></svg></button>
   <a href="https://wa.me/?text={{ wa_text | url_encode }}" aria-label="Share on WhatsApp" title="Share on WhatsApp" target="_blank" rel="noopener noreferrer nofollow"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-wa"/></svg></a>
   <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ eu }}" aria-label="Share on LinkedIn" title="Share on LinkedIn" target="_blank" rel="noopener noreferrer nofollow"><svg width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/share-sprite.svg#sh-li"/></svg></a>
