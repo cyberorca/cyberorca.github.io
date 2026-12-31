@@ -60,6 +60,11 @@ A security blogger, Simon Willison, describes the same combination as a "lethal 
 <figcaption>The rule of two: allow at most two of the three, or put a person in the loop.</figcaption>
 </figure>
 
+<figure>
+<img src="robot-reading-books-pixabay.webp" alt="Pen drawing of a small robot with a glowing light-bulb head, sitting on a stack of books and reading an open book." width="900" height="897" loading="lazy" decoding="async" style="max-width:100%;height:auto">
+<figcaption>A model reads whatever it is given. Illustration by Patricia_Artflow on Pixabay (Pixabay Content Licence), resized.</figcaption>
+</figure>
+
 ## What the main guidance says to do
 
 OWASP's mitigation list for LLM01 includes, among other points (paraphrased):
@@ -72,8 +77,6 @@ OWASP's mitigation list for LLM01 includes, among other points (paraphrased):
 
 OWASP also says it is unclear whether any fool-proof method of prevention exists. That matches the NCSC: layers of limits, not one fix.
 
-A public security reference repository also lists mitigations, in four short points: treat tool output as untrusted data, break the three-property combination above, require human approval and allowlists for tools that change things or send data out, and remove markup that loads automatically. That is a pointer to the same ideas, mentioned in that list, not a recommendation by this blog, and the list's separate attack material is not used here. (Source: PayloadsAllTheThings by swisskyrepo, MIT licence, commit 22a2a5f, accessed 27 December 2026; [upstream](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/22a2a5f).)
-
 ## What this means if you just use an assistant
 
 You do not need to be an engineer to apply the idea:
@@ -81,7 +84,7 @@ You do not need to be an engineer to apply the idea:
 1. **Ask what it can read and what it can do.** An assistant that only reads carries lower risk than one that can also send, pay, delete or post, but not zero risk: it can still be misled, and what it shows you can still carry data out.
 2. **Keep approval on for actions that cannot be undone**: sending messages, spending money, changing settings, deleting files. Approve only the few steps that matter; approving every step by habit stops working as a check.
 3. **Give it the least access that does the job.** A separate account or a read-only key beats full access.
-4. **Do not put secrets in what it reads.** See [Your Secrets Are Probably in Your Repo](/your-secrets-are-probably-in-your-repo/).
+4. **Do not put secrets in what it reads.** See [Your Secrets Are Probably in Your Repo](/your-secrets-are-probably-in-your-repo/). If a key or password did reach an assistant or a page it read, revoke or change it first.
 5. **Treat its output as a draft** when the input came from somewhere you do not control.
 
 If you build with these systems, apply the same thinking in code: constrain the tools, keep the model's keys narrow, and put the approval step in your program, not in the prompt.
